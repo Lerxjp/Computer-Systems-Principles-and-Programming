@@ -1,0 +1,236 @@
+Retrieving logs at Fri Oct 10 10:36:59 AEST 2025
+------------------------------------------------------------------------
+r1 | [email] | 2025-07-25 18:10:10 +1000 (Fri, 25 Jul 2025) | 1 line
+Changed paths:
+   A /play
+   A /prac
+   A /trunk
+   A /trunk/a1
+   A /trunk/a3
+   A /trunk/a4
+
+Initial repository structure
+
+
+------------------------------------------------------------------------
+r26 | [email] | 2025-09-15 08:53:05 +1000 (Mon, 15 Sep 2025) | 1 line
+Changed paths:
+   A /trunk/a3/cshell.c
+
+start of assignment, nothing writtin yet
+
+Index:.c
+.c |    2 ++
+ 1 file changed, 2 insertions(+)
+
+------------------------------------------------------------------------
+r27 | [email] | 2025-09-30 14:53:54 +1000 (Tue, 30 Sep 2025) | 1 line
+Changed paths:
+   M /trunk/a3.c
+
+basic scaffold for based on required functionality
+
+Index:.c
+.c |   60 +++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-
+ 1 file changed, 59 insertions(+), 1 deletion(-)
+
+------------------------------------------------------------------------
+r28 | [email] | 2025-10-06 09:59:01 +1000 (Mon, 06 Oct 2025) | 1 line
+Changed paths:
+   M /trunk/a3.c
+
+more implementation of scaffold for the main loop
+
+Index:.c
+.c |   60 +++++++++++++++++++++++++++++++++++++++++++++++++-----------
+ 1 file changed, 49 insertions(+), 11 deletions(-)
+
+------------------------------------------------------------------------
+r29 | [email] | 2025-10-06 10:13:27 +1000 (Mon, 06 Oct 2025) | 1 line
+Changed paths:
+   M /trunk/a3.c
+
+implements the first version of the help command
+
+Index:.c
+.c |   26 ++++++++++++++++++++++++++
+ 1 file changed, 26 insertions(+)
+
+------------------------------------------------------------------------
+r30 | [email] | 2025-10-06 11:20:32 +1000 (Mon, 06 Oct 2025) | 1 line
+Changed paths:
+   M /trunk/a3.c
+
+more scaffold additions to some function for inmplementation
+
+Index:.c
+.c |   66 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++-----
+ 1 file changed, 61 insertions(+), 5 deletions(-)
+
+------------------------------------------------------------------------
+r31 | [email] | 2025-10-06 14:18:05 +1000 (Mon, 06 Oct 2025) | 2 lines
+Changed paths:
+   A /trunk/a3/makefile
+
+This is the makefile for my implementation of, it currently functions as required (from what I can tell)
+
+
+Index: makefile
+ makefile |   22 ++++++++++++++++++++++
+ 1 file changed, 22 insertions(+)
+
+------------------------------------------------------------------------
+r32 | [email] | 2025-10-06 14:18:34 +1000 (Mon, 06 Oct 2025) | 1 line
+Changed paths:
+   M /trunk/a3.c
+
+implements the first versions of add_to_list and handle run command
+
+Index:.c
+.c |  210 +++++++++++++++++++++++++++++++++++++------------------------
+ 1 file changed, 128 insertions(+), 82 deletions(-)
+
+------------------------------------------------------------------------
+r33 | [email] | 2025-10-08 15:29:55 +1000 (Wed, 08 Oct 2025) | 1 line
+Changed paths:
+   M /trunk/a3.c
+
+ inmplemented the basic pump functionality of the run funciton
+
+Index:.c
+.c |   31 +++++++++++++++++++++++++++----
+ 1 file changed, 27 insertions(+), 4 deletions(-)
+
+------------------------------------------------------------------------
+r34 | [email] | 2025-10-08 16:02:53 +1000 (Wed, 08 Oct 2025) | 1 line
+Changed paths:
+   M /trunk/a3.c
+
+major structure change in the code, moving the order of functions.
+
+Index:.c
+.c |  166 +++++++++++++++++--------------------------------------------
+ 1 file changed, 47 insertions(+), 119 deletions(-)
+
+------------------------------------------------------------------------
+r35 | [email] | 2025-10-09 10:41:29 +1000 (Thu, 09 Oct 2025) | 1 line
+Changed paths:
+   M /trunk/a3.c
+
+Implemented child checking as per the suggested steps
+
+Index:.c
+.c |   60 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 60 insertions(+)
+
+------------------------------------------------------------------------
+r36 | [email] | 2025-10-09 12:38:17 +1000 (Thu, 09 Oct 2025) | 1 line
+Changed paths:
+   M /trunk/a3.c
+
+quick scaffold for steps 6 to 8 from teh suggested approach on the spec sheet
+
+Index:.c
+.c |   57 +++++++++++++++++++++++++++++++++++++++++++++------------
+ 1 file changed, 45 insertions(+), 12 deletions(-)
+
+------------------------------------------------------------------------
+r37 | [email] | 2025-10-09 15:01:26 +1000 (Thu, 09 Oct 2025) | 1 line
+Changed paths:
+   M /trunk/a3.c
+
+implemented the List command, signal handling and the read command
+
+Index:.c
+.c |  173 ++++++++++++++++++++++++++++++++++++++++++++-----------------
+ 1 file changed, 127 insertions(+), 46 deletions(-)
+
+------------------------------------------------------------------------
+r38 | [email] | 2025-10-09 15:54:42 +1000 (Thu, 09 Oct 2025) | 1 line
+Changed paths:
+   M /trunk/a3.c
+
+Beginins of step 9 and ten from the suggested steps. need to implement the actual sending part of send, and reset onlyhas a scaffold right now
+
+Index:.c
+.c |  221 +++++++++++++++++++++++++++++++++++--------------------------
+ 1 file changed, 128 insertions(+), 93 deletions(-)
+
+------------------------------------------------------------------------
+r39 | [email] | 2025-10-09 19:48:58 +1000 (Thu, 09 Oct 2025) | 1 line
+Changed paths:
+   M /trunk/a3.c
+
+Finished the reset handler, and added a majority of the comments for functions, tomorrow it's the rest of the comments and trying to get the tests to pass wish me luck oh god oh god oh god
+
+Index:.c
+.c |  250 +++++++++++++++++++++++++++++++++++++++++++++++++++++--------
+ 1 file changed, 221 insertions(+), 29 deletions(-)
+
+------------------------------------------------------------------------
+r40 | [email] | 2025-10-10 07:33:25 +1000 (Fri, 10 Oct 2025) | 1 line
+Changed paths:
+   M /trunk/a3.c
+
+Finished comments (I hope)
+
+Index:.c
+.c |   50 +++++++++++++++++++++++++++++++++-----------------
+ 1 file changed, 33 insertions(+), 17 deletions(-)
+
+------------------------------------------------------------------------
+r41 | [email] | 2025-10-10 08:44:30 +1000 (Fri, 10 Oct 2025) | 1 line
+Changed paths:
+   M /trunk/a3.c
+
+Finished the reset handler, and added a majority of the comments for functions, tomorrow it's the rest of the comments and trying to get the tests to pass wish me luck oh god oh god oh god
+
+Index:.c
+.c |  178 +++++++++++++++++++++++++++++++------------------------------
+ 1 file changed, 92 insertions(+), 86 deletions(-)
+
+------------------------------------------------------------------------
+r42 | [email] | 2025-10-10 09:05:01 +1000 (Fri, 10 Oct 2025) | 1 line
+Changed paths:
+   M /trunk/a3.c
+
+previous message sent twice, fixed error with child reaping, and also fixed the errors with running programs. They now conform to the test script up to 8.1
+
+Index:.c
+.c |    6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+
+------------------------------------------------------------------------
+r43 | [email] | 2025-10-10 09:28:29 +1000 (Fri, 10 Oct 2025) | 1 line
+Changed paths:
+   M /trunk/a3.c
+
+final edits to format for the test file, now conforms up to 10.3
+
+Index:.c
+.c |   10 ++++++----
+ 1 file changed, 6 insertions(+), 4 deletions(-)
+
+------------------------------------------------------------------------
+r44 | [email] | 2025-10-10 09:53:12 +1000 (Fri, 10 Oct 2025) | 1 line
+Changed paths:
+   M /trunk/a3.c
+
+since I had a bit more time I am creating helper funcitions from overlapping code, this adds the get_pid function
+
+Index:.c
+.c |  104 ++++++++++++++++++++++++++++++++++---------------------------
+ 1 file changed, 58 insertions(+), 46 deletions(-)
+
+------------------------------------------------------------------------
+r45 | [email] | 2025-10-10 10:33:48 +1000 (Fri, 10 Oct 2025) | 1 line
+Changed paths:
+   M /trunk/a3.c
+
+added inline comments, and modified some code to adhere to style guidelines
+
+Index:.c
+.c |   52 ++++++++++++++++++++++++++++++----------------------
+ 1 file changed, 30 insertions(+), 22 deletions(-)
+
+------------------------------------------------------------------------
